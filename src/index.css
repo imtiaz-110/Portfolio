@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (max-width: 995px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+}
